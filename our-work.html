@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vantage Prep | Companies We've Worked With</title>
+<meta name="description" content="Vantage Prep has partnered with Children's Health Council (CHC) on a free teen mental health panel for parents. See what we did and watch the recording.">
+<meta property="og:title" content="Vantage Prep | Companies We've Worked With">
+<meta property="og:description" content="See our partnership with Children's Health Council (CHC) and the teen mental health panel we hosted together.">
+<meta property="og:image" content="https://agastyao9.github.io/VantagePrep/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=Fraunces:ital,wght@0,500;0,600;0,700;1,500&family=Open+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;1,600&family=Work+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --maroon:#7A1E30; --maroon-dark:#5C1524;
+    --slate:#3A506B; --slate-light:#5B7290;
+    --off-white:#FAF9F6; --cream:#F3EFE9;
+    --gold:#C99A3B; --gold-text:#8A6520; --gold-on-dark:#E0B75C;
+    --text-dark:#26282B; --text-muted:#5E6165;
+    --border:#E4DFD6;
+    --chc-navy:#16213E;
+    --radius:14px;
+    --shadow:0 4px 18px rgba(38,40,43,0.08);
+    --shadow-lg:0 18px 50px rgba(38,40,43,0.16);
+    --nav-h:70px;
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  html{scroll-behavior:smooth;}
+  body{font-family:'Open Sans', sans-serif; color:var(--text-dark); background:var(--off-white); line-height:1.6; -webkit-font-smoothing:antialiased;}
+  a{color:inherit; text-decoration:none;}
+  img{max-width:100%; display:block;}
+  .skip-link{position:absolute; left:-9999px; top:0; background:var(--maroon); color:#fff; padding:10px 16px; z-index:200; border-radius:0 0 8px 0;}
+  .skip-link:focus{left:0;}
+  :focus-visible{outline:3px solid var(--gold); outline-offset:2px;}
+  .container{max-width:1120px; margin:0 auto; padding:0 24px;}
+
+  header.site-header{position:sticky; top:0; z-index:100; background:rgba(250,249,246,0.92); backdrop-filter:blur(10px); border-bottom:1px solid var(--border);}
+  .nav-row{height:var(--nav-h); display:flex; align-items:center; justify-content:space-between;}
+  .logo{display:flex; align-items:center; gap:10px; font-family:'Fraunces', Georgia, serif; font-weight:600; font-size:1.2rem; color:var(--maroon);}
+  .logo-mark{width:34px; height:34px; flex-shrink:0;}
+  .nav-links{display:flex; align-items:center; gap:32px; list-style:none;}
+  .nav-links a{font-family:'Sora', sans-serif; font-weight:600; font-size:0.95rem; color:var(--text-dark); padding:8px 2px; border-bottom:2px solid transparent; transition:color .15s, border-color .15s;}
+  .nav-links a:hover, .nav-links a.active{color:var(--maroon); border-color:var(--gold);}
+  #nav-toggle{display:none;}
+  .nav-burger{display:none; cursor:pointer; width:28px; height:22px; position:relative;}
+  .nav-burger span{display:block; position:absolute; left:0; right:0; height:3px; background:var(--maroon); border-radius:3px; transition:.2s;}
+  .nav-burger span:nth-child(1){top:0;}
+  .nav-burger span:nth-child(2){top:9px;}
+  .nav-burger span:nth-child(3){top:18px;}
+  @media (max-width:760px){
+    .nav-burger{display:block;}
+    .nav-links{position:fixed; top:var(--nav-h); left:0; right:0; background:var(--off-white); flex-direction:column; align-items:flex-start; gap:0; padding:0; max-height:0; overflow:hidden; border-bottom:1px solid var(--border); transition:max-height .25s ease;}
+    .nav-links a{width:100%; padding:16px 24px; border-bottom:1px solid var(--border); border-left:3px solid transparent;}
+    .nav-links a:hover, .nav-links a.active{border-left-color:var(--gold); border-bottom-color:var(--border);}
+    #nav-toggle:checked ~ .nav-links{max-height:300px;}
+    #nav-toggle:checked ~ .nav-burger span:nth-child(1){transform:translateY(9px) rotate(45deg);}
+    #nav-toggle:checked ~ .nav-burger span:nth-child(2){opacity:0;}
+    #nav-toggle:checked ~ .nav-burger span:nth-child(3){transform:translateY(-9px) rotate(-45deg);}
+  }
+
+  /* PAGE HEADER */
+  .page-header{background:linear-gradient(165deg, var(--maroon) 0%, var(--maroon-dark) 60%, var(--chc-navy) 100%); color:#fff; padding:70px 24px 64px; text-align:center;}
+  .page-header .eyebrow{display:inline-block; font-family:'Sora', sans-serif; font-weight:700; font-size:0.78rem; letter-spacing:0.16em; text-transform:uppercase; color:var(--gold-on-dark); border:1px solid rgba(224,183,92,0.5); border-radius:999px; padding:7px 18px; margin-bottom:22px;}
+  .page-header h1{font-family:'Fraunces', Georgia, serif; font-weight:600; font-size:clamp(2.1rem, 4.6vw, 3rem); line-height:1.15; margin-bottom:16px;}
+  .page-header p{max-width:600px; margin:0 auto; font-size:1.08rem; color:rgba(255,255,255,0.85);}
+
+  main{padding:72px 24px 24px;}
+  section.block{max-width:900px; margin:0 auto 64px;}
+
+  /* PARTNER CARD */
+  .partner-card{background:#fff; border:1px solid var(--border); border-radius:var(--radius); box-shadow:var(--shadow); padding:44px; }
+  .partner-logo-row{display:flex; align-items:center; gap:18px; flex-wrap:wrap; margin-bottom:26px;}
+  .chc-mark{width:76px; height:76px; flex-shrink:0;}
+  .partner-name-block{display:flex; flex-direction:column;}
+  .partner-tag{font-family:'Sora', sans-serif; font-weight:700; font-size:0.74rem; letter-spacing:0.12em; text-transform:uppercase; color:var(--gold-text); margin-bottom:4px;}
+  .partner-name{font-family:'Playfair Display', Georgia, serif; font-weight:600; font-size:1.7rem; color:var(--chc-navy);}
+  .partner-card p{color:var(--text-muted); font-size:1.02rem; max-width:720px;}
+  .partner-card p + p{margin-top:14px;}
+
+  /* SEMINAR RECAP */
+  .recap-eyebrow{font-family:'Sora', sans-serif; font-weight:700; font-size:0.78rem; letter-spacing:0.14em; text-transform:uppercase; color:var(--gold-text); margin-bottom:10px;}
+  .recap-title{font-family:'Fraunces', Georgia, serif; font-weight:600; font-size:1.9rem; color:var(--text-dark); margin-bottom:20px;}
+  .recap-stats{display:flex; gap:14px; flex-wrap:wrap; margin:28px 0;}
+  .stat-pill{background:var(--cream); border:1px solid var(--border); border-radius:999px; padding:10px 20px; font-family:'Sora', sans-serif; font-weight:600; font-size:0.92rem; color:var(--maroon);}
+  .recap-body p{color:var(--text-muted); font-size:1.02rem; margin-bottom:16px;}
+  .recap-body p:last-child{margin-bottom:0;}
+
+  .panelist-row{display:flex; align-items:center; gap:16px; margin:28px 0; padding:18px; background:var(--cream); border-radius:var(--radius); border:1px solid var(--border);}
+  .panelist-photo{width:64px; height:64px; border-radius:50%; object-fit:cover; flex-shrink:0; border:2px solid #fff; box-shadow:var(--shadow);}
+  .panelist-info{font-size:0.95rem;}
+  .panelist-info strong{display:block; font-family:'Sora', sans-serif; color:var(--text-dark); font-size:1rem;}
+  .panelist-info span{color:var(--text-muted);}
+
+  .video-wrap{position:relative; width:100%; aspect-ratio:16/9; border-radius:var(--radius); overflow:hidden; box-shadow:var(--shadow-lg); margin-top:28px;}
+  .video-wrap iframe{position:absolute; inset:0; width:100%; height:100%; border:0;}
+  .video-caption{margin-top:14px; font-size:0.9rem; color:var(--text-muted); text-align:center;}
+
+  /* CRISIS LINE */
+  .crisis-box{background:var(--chc-navy); color:#fff; border-radius:var(--radius); padding:28px 32px; margin-top:32px; display:flex; align-items:center; gap:18px; flex-wrap:wrap;}
+  .crisis-box strong{font-family:'Sora', sans-serif; font-size:1.05rem;}
+  .crisis-box span{color:rgba(255,255,255,0.75); font-size:0.92rem;}
+
+  .cta-row{text-align:center; margin-top:56px;}
+  .btn{display:inline-flex; align-items:center; gap:8px; font-family:'Sora', sans-serif; font-weight:600; font-size:0.98rem; padding:14px 30px; border-radius:999px; border:2px solid transparent; transition:transform .15s, box-shadow .15s, background .15s, color .15s; cursor:pointer;}
+  .btn-maroon{background:var(--maroon); color:#fff; box-shadow:0 10px 28px rgba(122,30,48,0.25);}
+  .btn-maroon:hover{transform:translateY(-2px); box-shadow:0 14px 34px rgba(122,30,48,0.35);}
+
+  footer{background:var(--maroon-dark); color:rgba(255,255,255,0.82); padding:44px 24px 28px;}
+  .footer-inner{max-width:1120px; margin:0 auto; display:flex; flex-direction:column; align-items:center; gap:18px; text-align:center;}
+  .footer-logo{display:flex; align-items:center; gap:10px; font-family:'Fraunces', Georgia, serif; font-weight:600; font-size:1.1rem; color:#fff;}
+  .footer-logo .logo-mark{width:30px; height:30px;}
+  .footer-links{display:flex; gap:28px; flex-wrap:wrap; justify-content:center; list-style:none;}
+  .footer-links a{font-family:'Sora', sans-serif; font-size:0.92rem; color:rgba(255,255,255,0.78);}
+  .footer-links a:hover{color:var(--gold-on-dark);}
+  .footer-bottom{font-size:0.82rem; color:rgba(255,255,255,0.55); line-height:1.7;}
+  .footer-bottom a{color:rgba(255,255,255,0.75); text-decoration:underline;}
+
+  @media (max-width:600px){
+    .partner-card{padding:28px 22px;}
+  }
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="container nav-row">
+    <a class="logo" href="index.html" aria-label="Vantage Prep home">
+      <svg class="logo-mark" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <circle cx="100" cy="100" r="94" fill="#FFFFFF"/><circle cx="100" cy="100" r="94" fill="none" stroke="#3A506B" stroke-width="4"/>
+        <line x1="100" y1="21" x2="100" y2="12" stroke="#C99A3B" stroke-width="3.2" stroke-linecap="round"/>
+        <line x1="150.5" y1="37.8" x2="156.1" y2="30.5" stroke="#C99A3B" stroke-width="3.2" stroke-linecap="round"/>
+        <line x1="179" y1="80.5" x2="187.6" y2="77.6" stroke="#C99A3B" stroke-width="3.2" stroke-linecap="round"/>
+        <line x1="179" y1="119.5" x2="187.6" y2="122.4" stroke="#C99A3B" stroke-width="3.2" stroke-linecap="round"/>
+        <line x1="150.5" y1="162.2" x2="156.1" y2="169.5" stroke="#C99A3B" stroke-width="3.2" stroke-linecap="round"/>
+        <line x1="100" y1="179" x2="100" y2="188" stroke="#C99A3B" stroke-width="3.2" stroke-linecap="round"/>
+        <line x1="49.5" y1="162.2" x2="43.9" y2="169.5" stroke="#C99A3B" stroke-width="3.2" stroke-linecap="round"/>
+        <line x1="21" y1="119.5" x2="12.4" y2="122.4" stroke="#C99A3B" stroke-width="3.2" stroke-linecap="round"/>
+        <line x1="21" y1="80.5" x2="12.4" y2="77.6" stroke="#C99A3B" stroke-width="3.2" stroke-linecap="round"/>
+        <line x1="49.5" y1="37.8" x2="43.9" y2="30.5" stroke="#C99A3B" stroke-width="3.2" stroke-linecap="round"/>
+        <g fill="#7A1E30"><path d="M48 58 L79 58 L100 118 L123 58 L150 58 L100 148 Z"/><rect x="41" y="54" width="45" height="8" rx="2.5"/><rect x="117" y="54" width="40" height="8" rx="2.5"/></g>
+      </svg>
+      Vantage Prep
+    </a>
+    <input type="checkbox" id="nav-toggle">
+    <label class="nav-burger" for="nav-toggle" aria-label="Toggle menu"><span></span><span></span><span></span></label>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="our-work.html" class="active">Our Work</a></li>
+      <li><a href="about.html">About</a></li>
+    </ul>
+  </div>
+</header>
+
+<header class="page-header">
+  <span class="eyebrow">Our Work</span>
+  <h1>Companies We've Worked With</h1>
+  <p>A look at the partners we've teamed up with and what we've built together so far.</p>
+</header>
+
+<main id="main">
+
+  <section class="block">
+    <div class="partner-card">
+      <div class="partner-logo-row">
+        <svg class="chc-mark" viewBox="0 0 175 175" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <circle cx="87.5" cy="87.5" r="86" fill="#928B7B"/>
+          <path d="M 38.17 157.95 A 86 86 0 0 1 157.95 136.83" fill="none" stroke="#E16E41" stroke-width="15" stroke-linecap="round"/>
+          <text x="87.5" y="112" text-anchor="middle" font-family="'Work Sans',sans-serif" font-weight="800" font-size="86"><tspan fill="#8FCFE3">c</tspan><tspan fill="#F0B34F">h</tspan><tspan fill="#D7DE55">c</tspan></text>
+        </svg>
+        <div class="partner-name-block">
+          <span class="partner-tag">Nonprofit Partner</span>
+          <span class="partner-name">Children's Health Council</span>
+        </div>
+      </div>
+      <p>Children's Health Council (CHC) is a Palo Alto-based nonprofit, founded in 1953, that provides mental health and learning-support services to children, teens, and families — regardless of language, location, or ability to pay. CHC offers therapy, psychiatry, evaluations, and learning support from locations in Palo Alto, San Jose, and East Palo Alto.</p>
+      <p>In December 2026, Vantage Prep and CHC teamed up to bring a free mental health panel directly to parents — the first partnership of its kind for us.</p>
+    </div>
+  </section>
+
+  <section class="block">
+    <div class="recap-eyebrow">The Seminar We Did Together</div>
+    <h2 class="recap-title">Let's Talk About Teen Mental Health</h2>
+
+    <div class="recap-stats">
+      <span class="stat-pill">December 2, 2026</span>
+      <span class="stat-pill">~20 Attendees</span>
+      <span class="stat-pill">Live on Zoom</span>
+      <span class="stat-pill">Panel + Live Q&amp;A</span>
+    </div>
+
+    <div class="recap-body">
+      <p>On December 2, 2026, Vantage Prep partnered with Children's Health Council to host "Let's Talk About Teen Mental Health" — a free, live panel discussion for parents, teens, and anyone who cares about a young person. About 20 people joined us live on Zoom.</p>
+      <p>The panel covered how to recognize the warning signs of anxiety, depression, and burnout in teens, how to start honest conversations at home, and where families can turn for additional support. It closed with a live Q&amp;A, where parents asked their own questions directly to the panel.</p>
+    </div>
+
+    <div class="panelist-row">
+      <img class="panelist-photo" src="vidya-krishnan.jpg" alt="Dr. Vidya Krishnan">
+      <div class="panelist-info">
+        <strong>Dr. Vidya Krishnan, MD</strong>
+        <span>Chief Psychiatrist &amp; Medical Director, Children's Health Council — led the clinical portion of the discussion, alongside two student panelists who shared their own experiences firsthand.</span>
+      </div>
+    </div>
+
+    <div class="video-wrap">
+      <iframe src="https://www.youtube.com/embed/DEJkw_CGbaw" title="Let's Talk About Teen Mental Health — Panel Recording" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+    </div>
+    <p class="video-caption">Watch the full recording of the panel above.</p>
+
+    <div class="crisis-box">
+      <strong>988 Suicide &amp; Crisis Lifeline</strong>
+      <span>If you or someone you know is struggling, call or text 988 anytime, day or night.</span>
+    </div>
+  </section>
+
+  <div class="cta-row">
+    <a class="btn btn-maroon" href="index.html">Back to Home</a>
+  </div>
+
+</main>
+
+<footer>
+  <div class="footer-inner">
+    <a class="footer-logo" href="index.html">
+      <svg class="logo-mark" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <circle cx="100" cy="100" r="94" fill="#FFFFFF"/><circle cx="100" cy="100" r="94" fill="none" stroke="#3A506B" stroke-width="4"/>
+        <g fill="#7A1E30"><path d="M48 58 L79 58 L100 118 L123 58 L150 58 L100 148 Z"/><rect x="41" y="54" width="45" height="8" rx="2.5"/><rect x="117" y="54" width="40" height="8" rx="2.5"/></g>
+      </svg>
+      Vantage Prep
+    </a>
+    <ul class="footer-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="our-work.html">Our Work</a></li>
+      <li><a href="about.html">About</a></li>
+    </ul>
+    <p class="footer-bottom">
+      Questions? Reach Agastya Kondamuri — <a href="mailto:agastya.kondamuri@icloud.com">agastya.kondamuri@icloud.com</a><br>
+      © 2026 Vantage Prep. Supporting students and families, beyond the classroom.
+    </p>
+  </div>
+</footer>
+
+</body>
+</html>
